@@ -672,6 +672,9 @@ export default function Home() {
                   ※ コーラス本数・尺・特殊な構成などにより、
                   追加料金が発生する場合があります。
                 </p>
+                <p className="font-bold text-black/80">
+                  ※ 法人様からのご依頼は追加料金が発生します。料金は個別にお見積もりいたします。
+                </p>
               </div>
             </div>
           </div>
@@ -784,6 +787,9 @@ export default function Home() {
 
               <p className="mt-2 text-sm leading-6 text-black/65">
                 空き状況を確認して、初稿希望日を選んでご依頼いただけます。
+              </p>
+              <p className="mt-2 text-sm font-bold leading-6">
+                法人様はメールまたはXのDMから直接ご連絡ください。
               </p>
             </div>
 
